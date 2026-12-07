@@ -44,7 +44,9 @@ subprojects {
     }
 
     afterEvaluate {
-        build.finalizedBy(rootProject.tasks.named("mergeJars"))
+        if (project.name != "common") {
+            build.finalizedBy(rootProject.tasks.named("mergeJars"))
+        }
     }
 }
 
@@ -58,5 +60,9 @@ afterEvaluate {
         neoforge {
             inputJar.set(layout.projectDirectory.file("neoforge/build/libs/${rootProject.archives_base_name}-${rootProject.mod_version}.jar"))
         }
+    }
+
+    tasks.named("mergeJars").configure {
+        mustRunAfter(":fabric:shadowJar", ":neoforge:shadowJar")
     }
 }

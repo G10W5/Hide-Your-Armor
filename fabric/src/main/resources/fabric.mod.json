@@ -5,11 +5,17 @@
     "name": "Hide Your Armor",
     "description": "Client-side utility for granular armor, shield, and elytra visibility control with opacity sliders.",
     "authors": ["G10W5"],
+    "contact": {
+        "homepage": "https://github.com/G10W5/Hide-Your-Armor",
+        "sources": "https://github.com/G10W5/Hide-Your-Armor",
+        "issues": "https://github.com/G10W5/Hide-Your-Armor/issues"
+    },
     "license": "MIT",
+    "icon": "assets/hidearmor/icon.png",
     "environment": "*",
     "entrypoints": {
-        "main": ["com.example.hidearmor.fabric.HideArmorFabric"],
-        "client": ["com.example.hidearmor.fabric.HideArmorFabricClient"]
+        "main": ["com.glow.hidearmor.fabric.HideArmorFabric"],
+        "client": ["com.glow.hidearmor.fabric.HideArmorFabricClient"]
     },
     "mixins": [
         "hidearmor.mixins.json"
