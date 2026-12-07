@@ -67,7 +67,7 @@ Full compatibility with Wildfire's Female Gender Mod (`5.0.0-Beta.5+`):
 Each download is a single universal JAR that works on both **Fabric** and **NeoForge**, powered by Architectury and Forgix. Pick the file that matches your Minecraft version:
 
 - **26.3** — `HideYourArmor-1.7.2+mc26.3-universal.jar`
-- **26.1, 26.1.1, 26.1.2, 26.2** — `HideYourArmor-1.7.1+mc26.1.2-universal.jar`
+- **26.1.2, 26.2** — `HideYourArmor-1.7.2+mc26.1.2-universal.jar`
 
 ### General Compatibility
 - Armor trim mods
@@ -76,8 +76,8 @@ Each download is a single universal JAR that works on both **Fabric** and **NeoF
 
 ## Requirements
 
-- Minecraft 26.3 (for 1.7.2; use 1.7.1 for 26.1.2–26.2)
-- Fabric Loader 0.19.5+ (+ Fabric API) or NeoForge 26.3+
+- Minecraft 26.1.2, 26.2, or 26.3 (download the matching 1.7.2 JAR above)
+- Fabric Loader 0.19.3+ (0.19.5+ on 26.3) + Fabric API, or NeoForge 26.1.2+ (26.3+ on 26.3)
 - Java 25+
 
 ## Notes

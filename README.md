@@ -73,10 +73,10 @@ Each jar is universal and works on both Fabric and NeoForge (built with Architec
 | Minecraft | File |
 | :--- | :--- |
 | 26.3 | `HideYourArmor-1.7.2+mc26.3-universal.jar` |
-| 26.1, 26.1.1, 26.1.2, 26.2 | `HideYourArmor-1.7.1+mc26.1.2-universal.jar` |
+| 26.1.2, 26.2 | `HideYourArmor-1.7.2+mc26.1.2-universal.jar` |
 
-1. **Fabric:** Fabric Loader 0.19.5+ and Fabric API (Java 25+)
-2. **NeoForge:** NeoForge 26.3+ (26.1.2+ for the 26.1.2/26.2 jar)
+1. **Fabric:** Fabric Loader 0.19.3+ (0.19.5+ for 26.3) and Fabric API (Java 25+)
+2. **NeoForge:** NeoForge 26.1.2+ (26.3+ for the 26.3 jar)
 
 Download the matching file from [Releases](https://github.com/G10W5/Hide-Your-Armor/releases) and drop it in `mods/`.
 
