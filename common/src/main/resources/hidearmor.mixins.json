@@ -1,6 +1,7 @@
 {
 	"required": true,
-	"package": "com.example.hidearmor.mixin",
+	"package": "com.glow.hidearmor.mixin",
+	"plugin": "com.glow.hidearmor.mixin.HideArmorMixinPlugin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [],
 	"client": [
@@ -10,6 +11,7 @@
 		"HeadFeatureRendererMixin",
 		"HotbarOverlayMixin",
 		"HotbarOverlayHudMixin",
+		"ItemFeatureRendererMixin",
 		"ItemInHandLayerMixin",
 		"PlayerRendererMixin",
 		"CapeRendererMixin",
@@ -17,7 +19,8 @@
 		"ShieldEntityModelMixin",
 		"ShieldModelRendererMixin",
 		"ShieldTransparencyMixin",
-		"WGFMGenderLayerMixin"
+		"SkullBlockRendererAccessor",
+		"SubmitHeadItem261Mixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

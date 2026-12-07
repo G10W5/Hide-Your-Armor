@@ -43,8 +43,10 @@ subprojects {
         targetCompatibility = JavaVersion.VERSION_25
     }
 
-    afterEvaluate {
-        build.finalizedBy(rootProject.tasks.named("mergeJars"))
+    if (project.name != "common") {
+        afterEvaluate {
+            build.finalizedBy(rootProject.tasks.named("mergeJars"))
+        }
     }
 }
 

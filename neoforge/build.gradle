@@ -26,6 +26,9 @@ dependencies {
     minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
     neoForge "net.neoforged:neoforge:${rootProject.neoforge_version}"
 
+    // Female Gender Mod for compat
+    compileOnly "maven.modrinth:female-gender:5.0.0+mc26.1-fabric"
+
     common(project(path: ":common")) { transitive = false }
     shadowCommon(project(path: ":common", configuration: "transformProductionNeoForge")) { transitive = false }
 }
