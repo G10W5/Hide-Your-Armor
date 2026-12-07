@@ -21,7 +21,7 @@ public final class ShieldHotbarOverlay {
 
     public static void render(GuiGraphicsExtractor ctx) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.gameMode == null || mc.options.hideGui) return;
+        if (mc.player == null || mc.gameMode == null) return;
 
         float shieldOpacity = HideArmorMod.getShieldOpacity();
         if (shieldOpacity >= 0.25f) return;
