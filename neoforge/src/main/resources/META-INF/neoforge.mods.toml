@@ -25,6 +25,6 @@ config="hidearmor.mixins.json"
 [[dependencies.${mod_id}]]
     modId="neoforge"
     type="required"
-    versionRange="[26.3,26.4)"
+    versionRange="[26.4.0.0-beta,27.0)"
     ordering="NONE"
     side="BOTH"

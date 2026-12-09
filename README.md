@@ -8,7 +8,7 @@
   <a href="https://github.com/G10W5/Hide-Your-Armor/releases">
     <img src="https://img.shields.io/github/v/release/G10W5/Hide-Your-Armor?style=for-the-badge&color=8A2BE2" alt="Releases" />
   </a>
-  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.2%20%7C%2026.3-darkgreen?style=for-the-badge" alt="Minecraft Version" />
+  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4-darkgreen?style=for-the-badge" alt="Minecraft Version" />
   <img src="https://img.shields.io/badge/Loader-Fabric%20%2B%20NeoForge-blue?style=for-the-badge" alt="Loader" />
 </p>
 
@@ -72,11 +72,12 @@ Each jar is universal and works on both Fabric and NeoForge (built with Architec
 
 | Minecraft | File |
 | :--- | :--- |
+| 26.4 | `HideYourArmor-1.8.2+mc26.4-universal.jar` |
 | 26.3 | `HideYourArmor-1.7.2+mc26.3-universal.jar` |
 | 26.1.2, 26.2 | `HideYourArmor-1.7.2+mc26.1.2-universal.jar` |
 
-1. **Fabric:** Fabric Loader 0.19.3+ (0.19.5+ for 26.3) and Fabric API (Java 25+)
-2. **NeoForge:** NeoForge 26.1.2+ (26.3+ for the 26.3 jar)
+1. **Fabric:** Fabric Loader 0.20.0+ for 26.4 (0.19.5+ for 26.3, 0.19.3+ for 26.1.2–26.2) and Fabric API (Java 25+)
+2. **NeoForge:** NeoForge 26.4.0.0-beta+ for 26.4 (26.3+ for 26.3, 26.1.2+ for 26.1.2–26.2)
 
 Download the matching file from [Releases](https://github.com/G10W5/Hide-Your-Armor/releases) and drop it in `mods/`.
 

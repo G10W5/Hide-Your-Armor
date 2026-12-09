@@ -2,7 +2,6 @@ package com.glow.hidearmor.mixin;
 
 import com.glow.hidearmor.HideArmorMod;
 import com.glow.hidearmor.ShieldBlockingOverlay;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.Hud;
@@ -25,7 +24,7 @@ public class HotbarOverlayMixin {
      * shield opacity, invisible at 25%+ shield opacity).
      */
     @Inject(method = "extractItemHotbar", at = @At("RETURN"))
-    private void onAfterHotbar(GuiGraphicsExtractor ctx, DeltaTracker tracker, CallbackInfo ci) {
+    private void onAfterHotbar(GuiGraphicsExtractor ctx, CallbackInfo ci) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null || mc.gameMode == null) return;
 

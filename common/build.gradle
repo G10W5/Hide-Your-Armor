@@ -12,7 +12,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
 
     // Female Gender Mod for compat
-    compileOnly "maven.modrinth:female-gender:5.0.0-Beta.5+mc26.3-fabric"
+    compileOnly "maven.modrinth:female-gender:5.0.0+mc26.3-fabric"
 }
 
 processResources {

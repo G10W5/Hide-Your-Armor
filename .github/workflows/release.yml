@@ -7,7 +7,7 @@ on:
         description: Release tag name
         required: true
         type: string
-        default: v1.7.2
+        default: v1.8.2
       publish:
         description: Publish draft release after uploading assets
         required: false
@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        branch: [main, mc26.1.2]
+        branch: [main]
     steps:
       - name: Checkout ${{ matrix.branch }}
         uses: actions/checkout@v4

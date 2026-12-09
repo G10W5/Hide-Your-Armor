@@ -4,7 +4,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.narration.NarrationElementOutput;
-import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.client.gui.screens.social.EntityPortraitWidget;
 import net.minecraft.network.chat.Component;
 
 public class PlayerPreviewWidget extends AbstractWidget {
@@ -20,7 +20,7 @@ public class PlayerPreviewWidget extends AbstractWidget {
     }
 
     @Override
-    protected void extractWidgetRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+    protected void extractWidgetRenderState(GuiGraphicsExtractor context) {
         Minecraft client = Minecraft.getInstance();
         if (client.player == null)
             return;
@@ -46,10 +46,9 @@ public class PlayerPreviewWidget extends AbstractWidget {
         // Draw entity in screen coordinates
         int entityY = y + slideYOffset;
         int size = Math.min(w, h) / 2;
-        InventoryScreen.extractEntityInInventoryFollowsMouse(
+        EntityPortraitWidget.extractEntityInInventoryFollowsMouse(
                 context, x, entityY, x + w, entityY + h,
-                (int) (size * 0.8), 0.0625f, (float) mouseX, (float) (mouseY + slideYOffset),
-                client.player);
+                size * 0.8f, 0.0625f, client.player);
     }
 
     @Override

@@ -10,7 +10,7 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -332,8 +332,8 @@ public class HideArmorScreen extends Screen {
         // ============================================================
 
         @Override
-        public void extractBackground(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
-                super.extractBackground(ctx, mx, my, delta);
+        public void extractBackground(GuiGraphicsExtractor ctx) {
+                super.extractBackground(ctx);
         }
 
         @Override
@@ -342,7 +342,9 @@ public class HideArmorScreen extends Screen {
         }
 
         @Override
-        public void extractRenderState(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
+        public void extractRenderState(GuiGraphicsExtractor ctx) {
+                int mx = ctx.mouseX();
+                int my = ctx.mouseY();
                 float anim = animProgress();
                 int yOff = (int) ((1f - anim) * 50f);
 
@@ -350,7 +352,7 @@ public class HideArmorScreen extends Screen {
                         // Draw darkened background
                         ctx.fill(0, 0, this.width, this.height, 0x80000000);
                         drawNamePopup(ctx);
-                        super.extractRenderState(ctx, mx, my, delta);
+                        super.extractRenderState(ctx);
                         return;
                 }
 
@@ -368,7 +370,7 @@ public class HideArmorScreen extends Screen {
                 drawPanel(ctx, anim);
 
                 // Render all children
-                super.extractRenderState(ctx, mx, my - yOff, delta);
+                super.extractRenderState(ctx);
 
                 // Post-child decorations
                 int px = px(), py = py();
@@ -474,7 +476,7 @@ public class HideArmorScreen extends Screen {
                                 for (int tx = 0; tx < PANEL_W; tx += tileSize) {
                                         int tw = Math.min(tileSize, PANEL_W - tx);
                                         int th = Math.min(tileSize, PANEL_H - ty);
-                                        ctx.blit(RenderPipelines.GUI_TEXTURED, BG_TEXTURE, px + tx, py + ty, 0.0f, 0.0f, tw, th, tileSize, tileSize, 0xFFFFFFFF);
+                                        ctx.blit(GuiPipeline.TEXTURED, BG_TEXTURE, px + tx, py + ty, 0.0f, 0.0f, tw, th, tileSize, tileSize, 0xFFFFFFFF);
                                 }
                         }
 
@@ -538,11 +540,11 @@ public class HideArmorScreen extends Screen {
                 }
 
                 @Override
-                protected void extractContents(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
-                        int bgColor = !this.active ? 0xFF242424 : (isHoveredOrFocused() ? 0xFF555555 : 0xFF333333);
+                protected void extractContents(GuiGraphicsExtractor ctx) {
+                        int bgColor = !this.active ? 0xFF242424 : ((isHovered() || isFocused()) ? 0xFF555555 : 0xFF333333);
                         ctx.fill(getX(), getY(), getX() + getWidth(), getY() + getHeight(), bgColor);
 
-                        int borderColor = !this.active ? 0xFF444444 : (isHoveredOrFocused() ? 0xFFAAAAAA : 0xFF666666);
+                        int borderColor = !this.active ? 0xFF444444 : ((isHovered() || isFocused()) ? 0xFFAAAAAA : 0xFF666666);
                         ctx.fill(getX(), getY(), getX() + getWidth(), getY() + 1, borderColor);
                         ctx.fill(getX(), getY() + getHeight() - 1, getX() + getWidth(), getY() + getHeight(), borderColor);
                         ctx.fill(getX(), getY(), getX() + 1, getY() + getHeight(), borderColor);
@@ -555,7 +557,7 @@ public class HideArmorScreen extends Screen {
                         ctx.text(HideArmorScreen.this.font, label, textX, textY, textColor, false);
 
                         // Red dot hint for deletable presets
-                        if (showDeleteHint && isHoveredOrFocused()) {
+                        if (showDeleteHint && (isHovered() || isFocused())) {
                                 int dotX = getX() + getWidth() - 5;
                                 int dotY = getY() + 2;
                                 ctx.fill(dotX, dotY, dotX + 2, dotY + 2, 0xFFFF4444);
@@ -595,7 +597,7 @@ public class HideArmorScreen extends Screen {
                 }
 
                 @Override
-                protected void extractContents(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
+                protected void extractContents(GuiGraphicsExtractor ctx) {
                         ctx.item(new ItemStack(item), getX() + (getWidth() - 16) / 2,
                                         getY() + (getHeight() - 16) / 2);
                         if (showCross) {
@@ -624,12 +626,12 @@ public class HideArmorScreen extends Screen {
                 }
 
                 @Override
-                protected void extractContents(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
+                protected void extractContents(GuiGraphicsExtractor ctx) {
                         int iconSize = 16;
                         int iconX = getX() + (getWidth() - iconSize) / 2;
                         int iconY = getY() + (getHeight() - iconSize) / 2;
                         int tint = enabled ? 0xFFFFFFFF : 0xFFAAAAAA;
-                        ctx.blit(RenderPipelines.GUI_TEXTURED, GLOBE_TEXTURE,
+                        ctx.blit(GuiPipeline.TEXTURED, GLOBE_TEXTURE,
                                         iconX, iconY, 0.0f, 0.0f, iconSize, iconSize, 16, 16, tint);
 
                         if (!enabled) {
@@ -646,7 +648,7 @@ public class HideArmorScreen extends Screen {
 
                         if (isHovered()) {
                                 ctx.setTooltipForNextFrame(HideArmorScreen.this.font,
-                                                Component.translatable("gui.hidearmor.global_preset"), mx, my);
+                                                Component.translatable("gui.hidearmor.global_preset"), ctx.mouseX(), ctx.mouseY());
                         }
                 }
         }
@@ -664,10 +666,10 @@ public class HideArmorScreen extends Screen {
                 }
 
                 @Override
-                protected void extractContents(GuiGraphicsExtractor ctx, int mx, int my, float delta) {
-                        super.extractContents(ctx, mx, my, delta);
+                protected void extractContents(GuiGraphicsExtractor ctx) {
+                        super.extractContents(ctx);
                         if (isHovered()) {
-                                ctx.setTooltipForNextFrame(HideArmorScreen.this.font, tooltipText, mx, my);
+                                ctx.setTooltipForNextFrame(HideArmorScreen.this.font, tooltipText, ctx.mouseX(), ctx.mouseY());
                         }
                 }
         }
