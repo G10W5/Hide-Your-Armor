@@ -18,7 +18,9 @@
   <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/MCVId_loop_1080.webp" alt="Per-Piece Opacity Sliders and Live 3D Preview Demo" width="100%" />
 </p>
 
-**Per-Piece Opacity & Live 3D Preview** — Press **`H`** to fade Helmet, Chestplate, Leggings, and Boots independently from `0%` to `100%` without pausing the game.
+<p align="center">
+  <strong>Per-Piece Opacity &amp; Live 3D Preview</strong> — Press <strong><code>H</code></strong> to fade Helmet, Chestplate, Leggings, and Boots independently from <code>0%</code> to <code>100%</code> without pausing the game.
+</p>
 
 ---
 
@@ -26,7 +28,9 @@
   <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/03-armor-glint-presets.png" alt="Armor Tab, Enchantment Glint Toggles, Presets, and Multiplayer Sync" width="100%" />
 </p>
 
-**Armor Glint, Presets &amp; Multiplayer Sync** — Toggle enchantment glint per piece, save up to 9 presets, toggle **Global Preset** (globe) for all players, or enable **Multiplayer Sync** (compass).
+<p align="center">
+  <strong>Armor Glint, Presets &amp; Multiplayer Sync</strong> — Toggle enchantment glint per piece, save up to 9 presets, toggle <strong>Global Preset</strong> (globe) for all players, or enable <strong>Multiplayer Sync</strong> (compass).
+</p>
 
 ---
 
@@ -34,7 +38,9 @@
   <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/04-shield-opacity.png" alt="Shield Opacity and Hotbar Blocking Indicator" width="100%" />
 </p>
 
-**Shield Opacity &amp; Hotbar Blocking Indicator** — Fade or hide your shield while keeping clear combat feedback — a hotbar blocking bar appears automatically below `25%` opacity.
+<p align="center">
+  <strong>Shield Opacity &amp; Hotbar Blocking Indicator</strong> — Fade or hide your shield while keeping clear combat feedback — a hotbar blocking bar appears automatically below <code>25%</code> opacity.
+</p>
 
 ---
 
@@ -42,7 +48,9 @@
   <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/05-misc-elytra-cape-skulls.png" alt="Misc Tab: Elytra, Skulls and Blocks, Capes, and Armor Trims" width="100%" />
 </p>
 
-**Elytra, Skulls &amp; Blocks, Capes &amp; Trims** — Independent opacity sliders in the **Misc** tab for every extra wearable slot, updating the 3D preview live.
+<p align="center">
+  <strong>Elytra, Skulls &amp; Blocks, Capes &amp; Trims</strong> — Independent opacity sliders in the <strong>Misc</strong> tab for every extra wearable slot, updating the 3D preview live.
+</p>
 
 ---
 
