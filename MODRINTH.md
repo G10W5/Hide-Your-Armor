@@ -1,89 +1,71 @@
-# Hide Your Armor
+<p align="center">
+  <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/01-hero-before-after.png" alt="Hide Your Armor — Before and After Comparison" width="100%" />
+</p>
 
-A client-side utility for granular armor, shield, elytra, skull/block, cape, and armor trim visibility control with opacity sliders. Finally take that screenshot without your bulky armor ruining the shot, or create the perfect roleplay outfit without hiding your skin underneath.
+<p align="center">
+  <strong>Show your skin, keep your protection.</strong> Smooth 0%–100% opacity sliders for armor, shields, elytra, trims, capes, and heads.
+</p>
 
-## Why Hide Your Armor?
+<p align="center">
+  <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%E2%80%93%2026.4-darkgreen?style=for-the-badge" alt="Minecraft 26.1.2 to 26.4" />
+  <img src="https://img.shields.io/badge/Loader-Fabric%20%2B%20NeoForge-blue?style=for-the-badge" alt="Fabric and NeoForge Universal" />
+  <img src="https://img.shields.io/badge/Side-Client%20%2B%20Optional%20Sync-8A2BE2?style=for-the-badge" alt="Client-Side with Optional Multiplayer Sync" />
+</p>
 
-Ever wanted to show off your custom skin but had to sacrifice protection? Want the perfect screenshot without taking off your gear? Hide Your Armor gives you full control over what you and other players see — without ever unequipping your armor. Adjust each piece independently, from fully visible to completely invisible, with smooth 0%–100% opacity sliders.
+---
 
-## Features
+<p align="center">
+  <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/MCVId_loop_1080.webp" alt="Per-Piece Opacity Sliders and Live 3D Preview Demo" width="100%" />
+</p>
 
-### Per-Piece Opacity Control
-- **Helmet** — Adjust opacity from 0% to 100%
-- **Chestplate** — Adjust opacity from 0% to 100%
-- **Leggings** — Adjust opacity from 0% to 100%
-- **Boots** — Adjust opacity from 0% to 100%
-- **Shield** — Adjust opacity from 0% to 100%
-- **Elytra** — Adjust opacity from 0% to 100% independently from the chestplate slider
-- **Skulls & Blocks** — Adjust opacity from 0% to 100% for skulls, player heads, and blocks worn on the head
-- **Cape** — Adjust cape opacity from 0% to 100%
-- **Armor Trims** — Adjust armor trim opacity from 0% to 100% independently
+**Per-Piece Opacity & Live 3D Preview** — Press **`H`** to fade Helmet, Chestplate, Leggings, and Boots independently from `0%` to `100%` without pausing the game.
 
-### Enchantment Glint Toggles
-Toggle enchantment glint independently on **Helmet**, **Chestplate**, **Leggings**, **Boots**, and **Shield**. Want your diamond chestplate's shimmer without helmet or shield glint? Each piece has its own glint toggle next to its opacity slider.
+---
 
-### Preset System
-- Save your favorite configurations as named presets
-- Up to **9 quick-load presets** accessible directly from the preset strip (2 built-in defaults + up to 7 custom presets)
-- Two built-in defaults: **Full Visibility** and **Invisible** (cannot be deleted)
-- Create new presets with the **+** button and give them custom names
-- Right-click any custom preset to delete it
-- Presets are saved to `config/hidearmor.json` and persist across sessions
-- **Global preset** — the globe toggle next to the multiplayer sync (compass) icon applies your current preset to every player you see; off by default, and mobs/armor stands are never affected
+<p align="center">
+  <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/03-armor-glint-presets.png" alt="Armor Tab, Enchantment Glint Toggles, Presets, and Multiplayer Sync" width="100%" />
+</p>
 
-### Hotbar Blocking Animation
-When your shield opacity is below 25%, a smooth animated overlay appears on whichever hotbar slot (main hand or offhand) is actively blocking with a shield. The overlay scales proportionally — the more hidden your shield is, the more prominent the blocking animation becomes.
+**Armor Glint, Presets &amp; Multiplayer Sync** — Toggle enchantment glint per piece, save up to 9 presets, toggle **Global Preset** (globe) for all players, or enable **Multiplayer Sync** (compass).
 
-### Player Preview
-A live 3D preview of your character is displayed in the config GUI, updating in real time without pausing the game.
+---
 
-## Multiplayer Sync
+<p align="center">
+  <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/04-shield-opacity.png" alt="Shield Opacity and Hotbar Blocking Indicator" width="100%" />
+</p>
 
-When enabled (on by default), your visibility settings are automatically synced on join and whenever you save changes, and cached by modded servers to relay to other players (including late joiners) who also have the mod installed:
-- Other modded players see your armor, shield, trims, skulls, elytra, and cape according to your settings
-- You see their settings too — everyone's preferences are respected (unless you enable **Global Preset**)
-- Disabling sync sends a reset so other players immediately see your default equipment again
-- Safe to use on vanilla servers — sync packets are never sent unless the server supports the channel
+**Shield Opacity &amp; Hotbar Blocking Indicator** — Fade or hide your shield while keeping clear combat feedback — a hotbar blocking bar appears automatically below `25%` opacity.
 
-## Configuration GUI
+---
 
-Press **H** (configurable in Minecraft's controls menu) to open the settings screen.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/G10W5/Hide-Your-Armor/main/docs/screenshots/05-misc-elytra-cape-skulls.png" alt="Misc Tab: Elytra, Skulls and Blocks, Capes, and Armor Trims" width="100%" />
+</p>
 
-The GUI features three tabs:
-- **Armor Tab** — Opacity sliders and glint toggles for helmet, chestplate, leggings, and boots
-- **Offhand Tab** — Opacity slider and glint toggle for your shield
-- **Misc Tab** — Opacity sliders for elytra, skulls & blocks, cape, and armor trims
+**Elytra, Skulls &amp; Blocks, Capes &amp; Trims** — Independent opacity sliders in the **Misc** tab for every extra wearable slot, updating the 3D preview live.
 
-Along the bottom row you'll find **Done**, **Multiplayer Sync** (compass), and **Global Preset** (globe). The preset strip above the main panel lets you save, load, and delete presets.
+---
 
-## Compatibility
+<details>
+<summary><b>Downloads &amp; Requirements (Universal Fabric + NeoForge JARs)</b></summary>
 
-### Wildfire's Female Gender Mod
-Full compatibility with Wildfire's Female Gender Mod (`5.0.0-Beta.5+`):
-- When chestplate opacity is set to 0%, breast size automatically adjusts to full (no more armor compression shrinking)
-- Breast armor opacity, trims, and enchantment glint follow your chestplate settings
+| Minecraft | Universal File | Loader Requirements |
+| :--- | :--- | :--- |
+| **26.4** | `HideYourArmor-1.8.2+mc26.4-universal.jar` | Fabric Loader `0.20.0+` + Fabric API, or NeoForge `26.4.0.0-beta+` |
+| **26.3** | `HideYourArmor-1.7.2+mc26.3-universal.jar` | Fabric Loader `0.19.5+` + Fabric API, or NeoForge `26.3+` |
+| **26.1.2, 26.2** | `HideYourArmor-1.7.2+mc26.1.2-universal.jar` | Fabric Loader `0.19.3+` + Fabric API, or NeoForge `26.1.2+` |
 
-### Multi-Loader Support
-Each download is a single universal JAR that works on both **Fabric** and **NeoForge**, powered by Architectury and Forgix. Pick the file that matches your Minecraft version:
+- **Java:** Java `25+` required. Each download is a single universal JAR for both **Fabric** and **NeoForge**.
 
-- **26.4** — `HideYourArmor-1.8.2+mc26.4-universal.jar`
-- **26.3** — `HideYourArmor-1.7.2+mc26.3-universal.jar`
-- **26.1.2, 26.2** — `HideYourArmor-1.7.2+mc26.1.2-universal.jar`
+</details>
 
-### General Compatibility
-- Armor trim mods
-- Shader / rendering mods
-- Server-side only mods (no server installation required for local use)
+<details>
+<summary><b>Controls, Compatibility &amp; FAQ</b></summary>
 
-## Requirements
+- **Controls:** Press **`H`** (rebindable in Minecraft's Controls menu) to open the config screen; press `Esc` or Done to save to `config/hidearmor.json`.
+- **Client-Side Safe on Vanilla Servers:** No server install needed for local use; sync packets are never sent unless the server supports the channel.
+- **Multiplayer Sync &amp; Global Preset:** Sync shares your settings with other modded players on servers that install the mod; Global Preset applies your current preset to every visible player (mobs and armor stands are never affected).
+- **Wildfire's Female Gender Mod (`5.0.0+`):** Full compatibility — breast armor layers follow chestplate opacity and glint, and `0%` chestplate opacity keeps breasts uncompressed.
+- **Purely Visual:** Armor, trims, and shields retain full vanilla protection and stats at any opacity.
 
-- Minecraft 26.4 (`1.8.2`) or 26.1.2 / 26.2 / 26.3 (`1.7.2` — download the matching JAR above)
-- Fabric Loader 0.20.0+ (for 26.4; 0.19.5+ for 26.3; 0.19.3+ for 26.1.2–26.2) + Fabric API, or NeoForge 26.4.0.0-beta+ (for 26.4; 26.3+ for 26.3; 26.1.2+ for 26.1.2–26.2)
-- Java 25+
-
-## Notes
-
-- This is a **client-side only** mod — no server installation required
-- Your visibility settings are purely visual — armor still provides full protection regardless of opacity
-- Settings are stored locally in `config/hidearmor.json`
-- Compatible with multiplayer — other modded clients will see your settings when both they and the server have the mod installed
+</details>
